@@ -47,5 +47,8 @@
 	],
 	"flux":[
 		"/flux/aus_birds.wav"
+	],
+	"script":[
+		"/script/cd.wav"
 	]
 }
